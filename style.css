@@ -205,18 +205,22 @@ header {
 .btn-map {
   display: inline-block;
   margin-top: 1.5rem;
-  padding: 0.8rem 1.8rem;
-  background: var(--accent);
-  color: var(--text);
+  padding: 0.6rem 1.4rem;
+  background: transparent;
+  color: var(--accent);
   text-decoration: none;
+  border: 1px solid var(--accent);
   border-radius: 4px;
   font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 0.95rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: background 0.3s, color 0.3s;
 }
 
 .btn-map:hover {
-  background: var(--accent-hover);
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
 }
 
 .palvelut {
